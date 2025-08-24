@@ -7,7 +7,7 @@ import ExperienceTimeline from "./components/ExperienceTimeline";
 import Projects from "./components/Projects";
 
 export default function PortfolioV2({ projects = [] }) {
-  const [theme, setTheme] = useState("indigo");
+  const [theme, setTheme] = useState("aurora");
   const toggleTheme = () => setTheme((t) => (t === "indigo" ? "aurora" : "indigo"));
 
   useEffect(() => {
